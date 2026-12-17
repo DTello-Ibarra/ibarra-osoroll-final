@@ -17,7 +17,7 @@ I built a WordPress site for a fictional Japanese and Mexican restaurant in Rock
 1. Start with a working WordPress installation. Install Twenty Twenty-Five and leave it installed.
 2. Copy `themes/theosoroll` to `wp-content/themes/theosoroll`. Activate the child theme under Appearance → Themes.
 3. Copy `plugins/osoroll-core` to `wp-content/plugins/osoroll-core`. Activate Oso Roll Core under Plugins.
-4. My site also uses Custom Post Type UI and Advanced Custom Fields. For a fresh setup, check which definitions already exist before adding any. The menu uses the post type `menu_item`, taxonomy `menu_category`, featured images, price and calories. Enable REST access for the post type, taxonomy and relevant fields. Match the field names to the plugin and app code.
+4. Activating the Oso Roll Core plugin registers the Menu Items custom post type, Menu Categories taxonomy, and four custom fields for price, dietary information, spice level, and calories. The plugin also enables REST API support for these features. I used Custom Post Type UI and Advanced Custom Fields during development, but these registrations are included in my custom plugin.
 5. Restore the site database and uploads from a private backup to reproduce the original content and settings. For a clean demo, create sample menu items, assign categories, add pictures and field values, and publish them. Follow the [plugin instructions](plugins/osoroll-core/) to add the menu shortcodes to a page.
 6. Copy `ibarra-app` into the WordPress root beside `wp-admin`. Save Settings → Permalinks with a pretty permalink structure. Open `/ibarra-app/` under the site URL and test a category and a search.
 
