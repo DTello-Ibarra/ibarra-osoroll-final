@@ -30,7 +30,7 @@ Twenty Twenty-Five
 ## Custom Block Patterns
 
 - The Oso Roll - Customer Testimonial
-- The Oso Roll - Retaurant Features
+- The Oso Roll - Restaurant Features
 - The Oso Roll - Menu CTA (uses a dynamic WordPress URL so the menu link can work across different hosting environment.)
 
 ## Installation

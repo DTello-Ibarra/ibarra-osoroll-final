@@ -4,7 +4,7 @@
 
 A custom WordPress plugin developed for The Oso Roll Sushi Restaurant as part of the Content Management Systems 2 course at Blackhawk Technical College.
 
-Teh plugin allows restaurant menu items to be added, organized, and updated through the WordPress dashboard without having to edit each page of the website.
+The plugin allows restaurant menu items to be added, organized, and updated through the WordPress dashboard without having to edit each page of the website.
 
 ## Features
 
@@ -33,7 +33,7 @@ Displays menu items assigned to the 'Trending' category so restaurant visitors c
 `[full_menu]`
 Displays full menu items published by restaurant. The items are organized by category and each item includes their featured image, name, description, price, and calories (when available). Each menu item is linked to its individual page.
 
-##Custom Hooks and Block Patterns
+## Custom Hooks and Block Patterns
 
 The plugin uses WordPress hooks to register custom content, load the stylesheet, and automatically add a menu call to action at the end of the individual blog posts.
 
