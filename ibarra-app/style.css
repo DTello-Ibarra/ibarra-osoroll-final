@@ -1,0 +1,242 @@
+@import url('https://fonts.googleapis.com/css2?family=Julius+Sans+One&family=Manrope:wght@400;500;600;700&display=swap');
+
+/* Brand Colors */
+:root {
+    --platinum: #EDEAE5;
+    --timberwolf: #DBD4CC;
+    --deep-taupe: #6F6251;
+    --dark-lava: #474237;
+    --underworld: #1F211C;
+    --dark-void: #161616;
+}
+
+/* General Styles */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--platinum);
+    color: var(--underworld);
+    font-family: 'Manrope', sans-serif;
+}
+
+/* Header */
+header {
+    background-color: var(--underworld);
+    color: var(--platinum);
+    padding: 55px 20px;
+    text-align: center;
+}
+
+h1 {
+    font-family: 'Julius Sans One', sans-serif;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 400;
+    letter-spacing: 4px;
+    margin: 0;
+}
+
+/* Category Filters */
+#filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 35px 20px;
+}
+
+#filters button {
+    background-color: transparent;
+    color: var(--dark-lava);
+    border: 1px solid var(--deep-taupe);
+    padding: 12px 20px;
+    font-family: 'Manrope', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#filters button:hover {
+    background-color: var(--deep-taupe);
+    color: var(--platinum);
+}
+
+#filters button.active {
+    background-color: var(--underworld);
+    color: var(--platinum);
+    border-color: var(--underworld);
+}
+
+/* Menu Grid */
+#menu {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 35px 60px;
+}
+
+/* Menu Cards */
+.card {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--underworld);
+    color: var(--platinum);
+    overflow: hidden;
+    padding-bottom: 28px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Featured Images */
+.card img {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    display: block;
+}
+
+/* Dish Titles */
+.card h3 {
+    font-family: 'Julius Sans One', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 400;
+    letter-spacing: 1px;
+    margin: 25px 25px 12px;
+}
+
+/* Prices */
+.price {
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: var(--platinum);
+    margin: 0 25px 8px;
+}
+
+/* Calories */
+.calories {
+    font-size: 0.9rem;
+    color: var(--timberwolf);
+    margin: 0 25px 25px;
+}
+
+/* View Details Link */
+.card a {
+    color: var(--platinum);
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    margin: auto 25px 0;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--timberwolf);
+    align-self: flex-start;
+}
+
+.card a:hover {
+    color: var(--timberwolf);
+}
+
+/* Tablet Layout */
+@media (max-width: 1024px) {
+    #menu {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile Layout */
+@media (max-width: 640px) {
+    #menu {
+        grid-template-columns: 1fr;
+        padding: 0 20px 40px;
+        gap: 22px;
+    }
+
+    header {
+        padding: 35px 15px;
+    }
+
+    #filters {
+        gap: 8px;
+        padding: 25px 15px;
+    }
+
+    #filters button {
+        font-size: 0.8rem;
+        padding: 10px 14px;
+    }
+}
+
+/* Search Form */
+#search-form {
+    display: flex;
+    justify-content: center;
+    max-width: 550px;
+    margin: 35px auto 0;
+    padding: 0 20px;
+}
+
+/* Search Input */
+#search-input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px 18px;
+    border: 1px solid var(--deep-taupe);
+    background-color: transparent;
+    color: var(--underworld);
+    font-family: 'Manrope', sans-serif;
+    font-size: 1rem;
+}
+
+#search-input::placeholder {
+    color: var(--deep-taupe);
+}
+
+#search-input:focus {
+    outline: 2px solid var(--dark-lava);
+    outline-offset: 2px;
+}
+
+/* Search Button */
+#search-form button {
+    background-color: var(--underworld);
+    color: var(--platinum);
+    border: 1px solid var(--underworld);
+    padding: 14px 25px;
+    font-family: 'Manrope', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#search-form button:hover {
+    background-color: var(--deep-taupe);
+}
+
+/* Mobile Search Form */
+@media (max-width: 640px) {
+    #search-form {
+        margin-top: 25px;
+    }
+
+    #search-input {
+        padding: 12px;
+    }
+
+    #search-form button {
+        padding: 12px 16px;
+        font-size: 0.8rem;
+    }
+}

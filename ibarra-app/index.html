@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Oso Roll Menu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Oso Roll Menu</h1>
+    </header>
+
+    <form id="search-form" role="search">
+    <input
+        type="search"
+        id="search-input"
+        placeholder="Search our menu..."
+        aria-label="Search menu items"
+    >
+    <button type="submit">Search</button>
+    </form>
+
+    <nav id="filters" aria-label="Filter by category"></nav>
+
+    <main id="menu" aria-live="polite">
+        Loading…
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
