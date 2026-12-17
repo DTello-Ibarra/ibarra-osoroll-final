@@ -1,0 +1,191 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "title": "The Osos Roll",
+    "settings": {
+        "layout": {
+        "contentSize": "645px",
+        "wideSize": "1340px"
+    },
+        "color": {
+        "palette": [
+      {
+        "slug": "platinum",
+        "color": "#EDEAE5",
+        "name": "Platinum"
+      },
+      {
+        "slug": "timberwolf",
+        "color": "#DBD4CC",
+        "name": "Timberwolf"
+      },
+      {
+        "slug": "deep-taupe",
+        "color": "#6F6251",
+        "name": "Deep Taupe"
+      },
+      {
+        "slug": "dark-lava",
+        "color": "#474237",
+        "name": "Dark Lava"
+      },
+      {
+        "slug": "underworld",
+        "color": "#1F211C",
+        "name": "Underworld"
+      },
+      {
+        "slug": "dark-void",
+        "color": "#161616",
+        "name": "Dark Void"
+      }
+    ]
+  },
+        "typography": {
+        "fontFamilies": [
+        {
+          "fontFamily": "\"Julius Sans One\", sans-serif",
+          "name": "Julius Sans One",
+          "slug": "julius-sans-one",
+          "fontFace": [
+            {
+              "fontFamily": "Julius Sans One",
+              "fontWeight": "400",
+              "fontStyle": "normal",
+              "src": [
+                "file:./assets/fonts/JuliusSansOne-Regular.ttf"
+              ]
+            }
+          ]
+        },
+        {
+          "fontFamily": "\"Manrope\", sans-serif",
+          "name": "Manrope",
+          "slug": "manrope",
+          "fontFace": [
+            {
+              "fontFamily": "Manrope",
+              "fontWeight": "100 900",
+              "fontStyle": "normal",
+              "src": [
+                "file:./assets/fonts/Manrope-VariableFont_wght.ttf"
+              ]
+            }
+          ]
+        }
+      ],
+    "fontSizes": [
+        {
+          "name": "Small",
+          "slug": "small",
+          "size": "0.875rem",
+          "fluid": false
+        },
+        {
+          "name": "Medium",
+          "slug": "medium",
+          "size": "1rem",
+          "fluid": false
+        },
+        {
+          "name": "Large",
+          "slug": "large",
+          "size": "1.5rem",
+          "fluid": {
+            "min": "1.25rem",
+            "max": "1.5rem"
+          }
+        },
+        {
+          "name": "Extra Large",
+          "slug": "x-large",
+          "size": "2rem",
+          "fluid": {
+            "min": "1.75rem",
+            "max": "2rem"
+          }
+        },
+        {
+          "name": "Extra Extra Large",
+          "slug": "xx-large",
+          "size": "3rem",
+          "fluid": {
+            "min": "2.25rem",
+            "max": "3rem"
+          }
+        }
+      ]
+    },
+   "spacing": {
+      "defaultSpacingSizes": false,
+      "spacingSizes": [
+        {
+          "name": "Tiny",
+          "slug": "20",
+          "size": "10px"
+        },
+        {
+          "name": "X-Small",
+          "slug": "30",
+          "size": "20px"
+        },
+        {
+          "name": "Small",
+          "slug": "40",
+          "size": "30px"
+        },
+        {
+          "name": "Regular",
+          "slug": "50",
+          "size": "clamp(30px, 5vw, 50px)"
+        },
+        {
+          "name": "Large",
+          "slug": "60",
+          "size": "clamp(30px, 7vw, 70px)"
+        },
+        {
+          "name": "X-Large",
+          "slug": "70",
+          "size": "clamp(50px, 7vw, 90px)"
+        },
+        {
+          "name": "XX-Large",
+          "slug": "80",
+          "size": "clamp(70px, 10vw, 140px)"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "#2B1A12",
+      "text": "#F6EFE4"
+    },
+    "typography": {
+      "fontFamily": "var:preset|font-family|manrope"
+    },
+    "elements": {
+      "heading": {
+        "typography": {
+          "fontFamily": "var:preset|font-family|julius-sans-one"
+        }
+      }
+    },
+    "blocks": {
+    "core/button": {
+        "color": {
+            "background": "#6F6251",
+            "text": "#EDEAE5"
+        },
+        "typography": {
+            "fontFamily": "var:preset|font-family|manrope",
+            "fontWeight": "600"
+        },
+        "border": {
+            "radius": "6px"
+        }
+     }
+    }
+  }
+}

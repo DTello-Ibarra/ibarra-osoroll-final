@@ -1,0 +1,32 @@
+
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "title": "Oso Roll – Light",
+  "styles": {
+    "color": {
+      "background": "#EDEAE5",
+      "text": "#1F211C"
+    },
+    "elements": {
+      "heading": {
+        "color": {
+          "text": "#474237"
+        }
+      },
+      "link": {
+        "color": {
+          "text": "#6F6251"
+        }
+      }
+    },
+    "blocks": {
+      "core/button": {
+        "color": {
+          "background": "#6F6251",
+          "text": "#EDEAE5"
+        }
+      }
+    }
+  }
+}
